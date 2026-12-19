@@ -1,0 +1,8 @@
+kind,bus,p_charge_max_mw,p_discharge_max_mw,p_min_mw,p_max_mw,e_rated_mwh,state_min_mwh,state_max_mwh,initial_state_mwh,s_rated_mva,ramp_up_mw_per_h,ramp_down_mw_per_h
+BESS,17,2.0,2.0,-2.0,2.0,8.0,0.8,7.2,4.0,,,
+BESS,21,2.0,2.0,-2.0,2.0,8.0,0.8,7.2,4.0,,,
+BESS,31,2.0,2.0,-2.0,2.0,8.0,0.8,7.2,4.0,,,
+CHP,30,,,0.36,2.4,,,,,3.0,1.2,1.2
+PV,18,,,,,,,,,3.0,,
+PV,22,,,,,,,,,3.0,,
+PV,32,,,,,,,,,3.0,,

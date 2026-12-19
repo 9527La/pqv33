@@ -1,0 +1,39 @@
+{
+  "s_base_mva": 10.0,
+  "v_base_kv": 12.66,
+  "dt_hours": 1.0,
+  "t_count": 24,
+  "pcc_p_min_mw": -5.0,
+  "pcc_p_max_mw": 5.0,
+  "pcc_q_min_mvar": -5.0,
+  "pcc_q_max_mvar": 5.0,
+  "pcc_transformer_limit_mva": 5.0,
+  "voltage_pu": {
+    "pcc": [
+      0.9,
+      1.1
+    ],
+    "others": [
+      0.95,
+      1.05
+    ]
+  },
+  "battery_model": "unit_efficiency",
+  "trajectories": 30,
+  "wasserstein_radius": 1.0973648033654382,
+  "risk_scales_in_family_order": [
+    1,
+    0.5,
+    1,
+    1.0
+  ],
+  "active_power_to_squared_voltage_weight_ratio": 5,
+  "eta": 0.25,
+  "beta": 0.95,
+  "family_budget_weights": {
+    "delivery": 1.0,
+    "voltage": 3.0,
+    "pcc": 0.5,
+    "thermal": 1.5
+  }
+}
